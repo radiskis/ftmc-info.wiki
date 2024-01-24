@@ -11,5 +11,5 @@ PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
 * apkarpyti;
 * pertvarkyti.
 Programa turi interaktyvią ir intuityvią grafinę sąsają.
-
+[[https://github.com/radiskis/ftmc-info/blob/main/img/pdf_arranger.png|alt=PDF Arranger ekrano nuotrauka]]
 https://github.com/pdfarranger/pdfarranger/releases
