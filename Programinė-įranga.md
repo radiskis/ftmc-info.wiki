@@ -32,7 +32,7 @@ Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 Dažnai prireikia pridėti ar išmesti puslapį iš **PDF** dokumento.
 Tam naudojama dažnai Adobe Acrobat programa yra brangi ir taip pat dažnai nėra būtina.
 
-### PDF Arranger (atviro kodo, veikia Windows, Linux)
+### PDF Arranger (atviro kodo, Windows, Linux)
 PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
 * sujungti;
 * padalinti;
