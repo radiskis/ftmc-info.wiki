@@ -23,9 +23,9 @@ Preview yra Apple standartinė **PDF** peržiūros programa, bet dažnas nežino
 * pertvarkyti.
 
 Naudojimosi instrukcijos:
-[Add, delete, or move PDF pages in Preview on Mac](https://support.apple.com/en-gu/guide/preview/add-delete-or-move-pdf-pages-prvw11793/11.0/mac/14.0)
-[Annotate a PDF in Preview on Mac](https://support.apple.com/en-gu/guide/preview/annotate-a-pdf-prvw11580/11.0/mac/14.0)
-[Combine PDFs in Preview on Mac](https://support.apple.com/en-gu/guide/preview/combine-pdfs-prvw43696/11.0/mac/14.0)
+* [Add, delete, or move PDF pages in Preview on Mac](https://support.apple.com/en-gu/guide/preview/add-delete-or-move-pdf-pages-prvw11793/11.0/mac/14.0)
+* [Annotate a PDF in Preview on Mac](https://support.apple.com/en-gu/guide/preview/annotate-a-pdf-prvw11580/11.0/mac/14.0)
+* [Combine PDFs in Preview on Mac](https://support.apple.com/en-gu/guide/preview/combine-pdfs-prvw43696/11.0/mac/14.0)
 
 ### Adobe Acrobat Reader (nemokama, Windows, Mac OS, Android sistemose)
 Adobe Acrobat Reader yra **PDF** peržiūros programa, ja galima redaguoti PDF failus:
