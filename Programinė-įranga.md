@@ -1,5 +1,5 @@
 ## Atsarginės kopijos
-Atsarginių kopijų darymas yra būtinas tiek organizacijoje, tiek šiuolaikiško žmogaus gyvenime. Juk nenorime, kad mėnesių mėnesius atliktų eksperimentų rezultatai dingtų sugedus saugyklai (genda tiek [SSD](https://www.backblaze.com/blog/ssd-edition-2023-mid-year-drive-stats-review/), tiek [HDD](https://www.backblaze.com/blog/backblaze-drive-stats-for-q3-2023/, atitinkamai 0,9 % ir 1,5 % per metus) ar blogiečiams tuos duomenis užšifravus. 
+Atsarginių kopijų darymas yra būtinas tiek organizacijoje, tiek šiuolaikiško žmogaus gyvenime. Juk nenorime, kad mėnesių mėnesius atliktų eksperimentų rezultatai dingtų sugedus saugyklai (genda tiek [SSD](https://www.backblaze.com/blog/ssd-edition-2023-mid-year-drive-stats-review/), tiek [HDD](https://www.backblaze.com/blog/backblaze-drive-stats-for-q3-2023/), atitinkamai 0,9 % ir 1,5 % per metus) ar blogiečiams tuos duomenis užšifravus. 
 
 FTMC paprastą įrankį duomenų dubliavimui: [FTMC Cloud](https://cloud.ftmc.lt/). Jis leidžia ne tik turėti nuolatinę duomenų kopiją prižiūrimame FTMC serveryje, bet ir jais dalintis tiek su FTMC žmonėmis, tiek su kolegomis kitose organizacijose.
 
