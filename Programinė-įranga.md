@@ -29,6 +29,22 @@ Lengvai valdoma rastrinės grafikos programa, leidžianti atlikti operacijų ir 
 
 [Atsisiųskite Paint.NET](https://www.getpaint.net/)
 
+### ImageJ (atviro kodo, Windows, Mac OS, Linux)
+Mokslinių vaizdų analizės ir apdorojimo programa su daug priedų specifiniams poreikiams.
+
+[Atsisiųskite ImageJ](https://imagej.net/software/imagej2/) arba [Fiji (ImageJ su priedais)](https://imagej.net/software/fiji/)
+
+## Teksto apdorojimas
+
+### Notepad++ (atviro kodo, Windows)
+Labai lanksti tekstinių failų redagavimo programa, leidžianti realiu laiku stebėti failų turinį, automatiškai redaguoti daug failų (pakeisti kablelius į taškus visam aplankui ir pan.).
+
+[Atsisiųskite Notepad++](https://notepad-plus-plus.org/downloads/)
+
+### WinMerge (atviro kodo, Windows)
+WinMerge leidžia palyginti tekstinių failų ar aplankų skirtumus.
+
+[Atsisiųskite WinMerge](https://winmerge.org/)
 
 ## Biuro (Office) programos
 
