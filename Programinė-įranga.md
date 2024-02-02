@@ -1,16 +1,33 @@
 ## Atsarginės kopijos
-Atsarginių kopijų darymas yra būtinas tiek organizacijoje, tiek šiuolaikiško žmogaus gyvenime. Juk nenorime, kad mėnesių mėnesius atliktų eksperimentų rezultatai dingtų sugedus saugyklai (genda tiek [SSD](https://www.backblaze.com/blog/ssd-edition-2023-mid-year-drive-stats-review/), tiek [HDD](https://www.backblaze.com/blog/backblaze-drive-stats-for-q3-2023/), atitinkamai 0,9 % ir 1,5 % per metus) ar blogiečiams tuos duomenis užšifravus. 
+Atsarginių kopijų darymas yra būtinas tiek organizacijoje, tiek šiuolaikiško žmogaus gyvenime. Juk nenorime, kad mėnesių mėnesius atliktų eksperimentų rezultatai dingtų sugedus saugyklai (genda tiek [SSD](https://www.backblaze.com/blog/ssd-edition-2023-mid-year-drive-stats-review/), tiek [HDD](https://www.backblaze.com/blog/backblaze-drive-stats-for-q3-2023/), atitinkamai 0,9 % ir 1,5 % per metus) ar netyčia juos ištrynus. 
 
-FTMC paprastą įrankį duomenų dubliavimui: [FTMC Cloud](https://cloud.ftmc.lt/). Jis leidžia ne tik turėti nuolatinę duomenų kopiją prižiūrimame FTMC serveryje, bet ir jais dalintis tiek su FTMC žmonėmis, tiek su kolegomis kitose organizacijose.
-
+FTMC paprastą įrankį duomenų dubliavimui: [FTMC Cloud](https://cloud.ftmc.lt/). Jis leidžia ne tik turėti nuolatinį duomenų sinchronizavimą su prižiūrimu FTMC serveriu, bet ir dalintis tais duomenimis tiek su FTMC darbuotojais, tiek su kolegomis kitose organizacijose.
 
 ## El. pašto programos
 ### Mozilla Thunderbird (atviro kodo, Windows, Mac OS, Linux)
 Nuo 2003 m. plėtojamos Mozilla Thunderbird el. pašto programos privalumai:
 * profilį su visais laiškais galima persikelti į bet kurios platformą - Windows > Mac OS ar Windows > Linux;
-* nenaudojami tarpiniai serveriai kaip [Outlook atveju](https://www.heise.de/news/Microsoft-lays-hands-on-login-data-Beware-of-the-new-Outlook-9358925.html).  
+* nenaudojami tarpiniai serveriai kaip [New Outlook atveju](https://www.heise.de/news/Microsoft-lays-hands-on-login-data-Beware-of-the-new-Outlook-9358925.html).  
 
 [Atsisiųskite Mozilla Thunderbird](https://www.thunderbird.net/)
+
+## Grafinės programos
+
+### Inkscape (atviro kodo, Windows, Mac OS, Linux)
+Inkscape yra vektorinės (keičiant dydį kokybė nekinta) grafikos redagavimo programa, kuri gali būti naudojama kaip alternatyva Corel Draw, Adobe Illustrator programoms.
+Inkscape išsiskiria plačiu formatų palaikymu: PDF, SVG, EPS, EMF, WMF, CDR ir kt. Reikia paminėti, kad šiuolaikinės naršyklės palaiko SVG rodymą svetainėse, tad nebereikia generuoti skirtingo dydžio paveikslėlių, kad jie atrodytų gerai.
+
+[Atsisiųskite Inkscape](https://www.inkscape.org)
+
+### GIMP (atviro kodo, Windows, Mac OS, Linux)
+Rastrinės (taškinės) grafikos programa, savo funkcijomis panaši į Adobe Photoshop, bet su sudėtingesniu valdymu.
+
+[Atsisiųskite GIMP](https://www.gimp.org)
+
+### Paint.NET (nemokama, Windows)
+Lengvai valdoma rastrinės grafikos programa, leidžianti atlikti operacijų ir palaikanti keletą sluoksnių, tad tinka ir sudėtingesniam redagavimui.
+
+[Atsisiųskite Paint.NET](https://www.getpaint.net/)
 
 
 ## Biuro (Office) programos
