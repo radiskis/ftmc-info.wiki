@@ -4,54 +4,54 @@ Atsarginių kopijų darymas yra būtinas tiek organizacijoje, tiek šiuolaikišk
 FTMC paprastą įrankį duomenų dubliavimui: [FTMC Cloud](https://cloud.ftmc.lt/). Jis leidžia ne tik turėti nuolatinį duomenų sinchronizavimą su prižiūrimu FTMC serveriu, bet ir dalintis tais duomenimis tiek su FTMC darbuotojais, tiek su kolegomis kitose organizacijose.
 
 ## El. pašto programos
-### Mozilla Thunderbird _(atviro kodo, Windows, Mac OS, Linux)_
+### Mozilla Thunderbird
 Nuo 2003 m. plėtojamos Mozilla Thunderbird el. pašto programos privalumai:
 * profilį su visais laiškais galima persikelti į bet kurios platformą - Windows > Mac OS ar Windows > Linux;
 * nenaudojami tarpiniai serveriai kaip [New Outlook atveju](https://www.heise.de/news/Microsoft-lays-hands-on-login-data-Beware-of-the-new-Outlook-9358925.html).  
 
-[Atsisiųskite Mozilla Thunderbird](https://www.thunderbird.net/)
+[Atsisiųskite Mozilla Thunderbird](https://www.thunderbird.net/) _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## Grafinės programos
 
 ### Inkscape
-_(atviro kodo, Windows, Mac OS, Linux)_
+
 Inkscape yra vektorinės (keičiant dydį kokybė nekinta) grafikos redagavimo programa, kuri gali būti naudojama kaip alternatyva Corel Draw, Adobe Illustrator programoms.
 Inkscape išsiskiria plačiu formatų palaikymu: PDF, SVG, EPS, EMF, WMF, CDR ir kt. Reikia paminėti, kad šiuolaikinės naršyklės palaiko SVG rodymą svetainėse, tad nebereikia generuoti skirtingo dydžio paveikslėlių, kad jie atrodytų gerai.
 
-[Atsisiųskite Inkscape](https://www.inkscape.org)
+[Atsisiųskite Inkscape](https://www.inkscape.org) _(atviro kodo, Windows, Mac OS, Linux)_
 
-### GIMP (atviro kodo, Windows, Mac OS, Linux)
+### GIMP
 Rastrinės (taškinės) grafikos programa, savo funkcijomis panaši į Adobe Photoshop, bet su sudėtingesniu valdymu.
 
-[Atsisiųskite GIMP](https://www.gimp.org)
+[Atsisiųskite GIMP](https://www.gimp.org) _(atviro kodo, Windows, Mac OS, Linux)_
 
-### Paint.NET (nemokama, Windows)
+### Paint.NET
 Lengvai valdoma rastrinės grafikos programa, leidžianti atlikti operacijų ir palaikanti keletą sluoksnių, tad tinka ir sudėtingesniam redagavimui.
 
-[Atsisiųskite Paint.NET](https://www.getpaint.net/)
+[Atsisiųskite Paint.NET](https://www.getpaint.net/) _(nemokama, Windows)_
 
-### ImageJ (atviro kodo, Windows, Mac OS, Linux)
+### ImageJ
 Mokslinių vaizdų analizės ir apdorojimo programa su daug priedų specifiniams poreikiams.
 
-[Atsisiųskite ImageJ](https://imagej.net/software/imagej2/) arba [Fiji (ImageJ su priedais)](https://imagej.net/software/fiji/)
+[Atsisiųskite ImageJ](https://imagej.net/software/imagej2/) arba [Fiji (ImageJ su priedais)](https://imagej.net/software/fiji/) _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## Teksto apdorojimas
 
-### Notepad++ (atviro kodo, Windows)
+### Notepad++ 
 Labai lanksti tekstinių failų redagavimo programa, leidžianti realiu laiku stebėti failų turinį, automatiškai redaguoti daug failų (pakeisti kablelius į taškus visam aplankui ir pan.).
 
-[Atsisiųskite Notepad++](https://notepad-plus-plus.org/downloads/)
+[Atsisiųskite Notepad++](https://notepad-plus-plus.org/downloads/) _(atviro kodo, Windows)_
 
-### WinMerge (atviro kodo, Windows)
+### WinMerge 
 WinMerge leidžia palyginti tekstinių failų ar aplankų skirtumus.
 
-[Atsisiųskite WinMerge](https://winmerge.org/)
+[Atsisiųskite WinMerge](https://winmerge.org/) _(atviro kodo, Windows)_
 
 ## Biuro (Office) programos
 
 Didžioji dalis kompiuterių FTMC įsigyjami su MS Office licencijomis.
 
-### LibreOffice (atviro kodo, Windows, Mac OS, Linux)
+### LibreOffice 
 LibreOffice biuro programų paketas, leidžia redaguoti DOCX, XLSX, PPTX failus.
 Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 * CSV failų atidarymas su neįprastu formatu nekeičiant pačio failo;
@@ -59,14 +59,14 @@ Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 * kartais pagadintus MS Office failus galima atverti, nes naudojamas kitoks tų failų skaitymas.
 
 ![libreoffice_calc](https://github.com/radiskis/ftmc-info/assets/2863891/9ab149f2-646d-4c0c-b7d5-ba66fa43147b)
-[Atsisiųskite LibreOffice](https://www.libreoffice.org/download/download-libreoffice/)
+[Atsisiųskite LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## PDF redagavimas
 
 Dažnai prireikia pridėti ar išmesti puslapį iš **PDF** dokumento.
 Tam naudojama dažnai Adobe Acrobat programa yra brangi ir taip pat dažnai nėra būtina.
 
-### PDF Arranger (atviro kodo, Windows, Linux)
+### PDF Arranger
 PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
 * sujungti;
 * padalinti;
@@ -77,7 +77,7 @@ PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
 Programa turi interaktyvią ir intuityvią grafinę sąsają.
 [[https://github.com/radiskis/ftmc-info/blob/main/img/pdf_arranger.png|alt=PDF Arranger ekrano nuotrauka]]
 
-[Parsisiųsti PDF Arranger](https://github.com/pdfarranger/pdfarranger/releases) (Windows sistemai reikia parsisiųsti ir įdiegti naujausią **MSI** failą)
+[Parsisiųsti PDF Arranger](https://github.com/pdfarranger/pdfarranger/releases) (Windows sistemai reikia parsisiųsti ir įdiegti naujausią **MSI** failą) _(atviro kodo, Windows, Linux)_
 
 ### Preview (integruota Apple Mac OS)
 Preview yra Apple standartinė **PDF** peržiūros programa, bet dažnas nežino, kad ja galima redaguoti PDF failus:
@@ -91,25 +91,25 @@ Naudojimosi instrukcijos:
 * [Annotate a PDF in Preview on Mac](https://support.apple.com/en-gu/guide/preview/annotate-a-pdf-prvw11580/11.0/mac/14.0)
 * [Combine PDFs in Preview on Mac](https://support.apple.com/en-gu/guide/preview/combine-pdfs-prvw43696/11.0/mac/14.0)
 
-### Adobe Acrobat Reader (nemokama, Windows, Mac OS, Android)
+### Adobe Acrobat Reader
 Adobe Acrobat Reader yra **PDF** peržiūros programa, ja galima redaguoti PDF failus:
 * pasirašyti pirštu, pele ar pridėti parašo paveikslėlį;
 * pridėti užrašus, geometrines figūras;
 * pridėti komentarus.
 
-[Vieta parsisiųsti Adobe Acrobat Reader](https://get.adobe.com/reader/) (būkite atidūs, nediekite kartu siūlomų apsaugos programų, jos tik trukdys darbui)
+[Vieta parsisiųsti Adobe Acrobat Reader](https://get.adobe.com/reader/) (būkite atidūs, nediekite kartu siūlomų apsaugos programų, jos tik trukdys darbui) _(nemokama, Windows, Mac OS, Android)_
 
-### Foxit PDF Reader (nemokama, Windows, Mac OS, Linux)
+### Foxit PDF Reader
 Foxit PDF Reader yra **PDF** peržiūros programa, ja galima redaguoti PDF failus:
 * pasirašyti pirštu, pele ar pridėti parašo paveikslėlį;
 * **pasirašyti dokumentą kvalifikuotu skaitmeniniu parašu**;
 * pridėti užrašus, geometrines figūras;
 * pridėti komentarus.
 
-[Parsisiųsti Foxit PDF Reader](https://www.foxit.com/pdf-reader/) (būkite atidūs, nediekite kartu siūlomų programų)
+[Parsisiųsti Foxit PDF Reader](https://www.foxit.com/pdf-reader/) (būkite atidūs, nediekite kartu siūlomų programų) _(nemokama, Windows, Mac OS, Linux)_
 
-### Briss (atviro kodo, Windows, Mac OS, Linux)
+### Briss 
 Briss yra maža programa vienam darbui:
 * automatiškai apkirpti PDF failo puslapius, kad neliktų bereikalingų paraščių, **tinka ruošti straipsnius disertacijoms straipsnių rinkinio pagrindu**.
 ![Briss ekrano nuotrauka](https://github.com/mbaeuerle/Briss-2.0/raw/master/img/croppingView.png)
-[Parsisiųsti Foxit PDF Reader](https://github.com/mbaeuerle/Briss-2.0), JAR failo paleidimui reikalinga Java JRE sistema, kurią galima gauti iš [SapMachine](https://sap.github.io/SapMachine/), diegiant nurodyti, kad JAR failus atidarytų su diegiama programa.
+[Parsisiųsti Foxit PDF Reader](https://github.com/mbaeuerle/Briss-2.0), JAR failo paleidimui reikalinga Java JRE sistema, kurią galima gauti iš [SapMachine](https://sap.github.io/SapMachine/), diegiant nurodyti, kad JAR failus atidarytų su diegiama programa. _(atviro kodo, Windows, Mac OS, Linux)_
