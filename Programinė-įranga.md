@@ -4,7 +4,7 @@ Atsarginių kopijų darymas yra būtinas tiek organizacijoje, tiek šiuolaikišk
 FTMC paprastą įrankį duomenų dubliavimui: [FTMC Cloud](https://cloud.ftmc.lt/). Jis leidžia ne tik turėti nuolatinį duomenų sinchronizavimą su prižiūrimu FTMC serveriu, bet ir dalintis tais duomenimis tiek su FTMC darbuotojais, tiek su kolegomis kitose organizacijose.
 
 ## El. pašto programos
-### Mozilla Thunderbird (atviro kodo, Windows, Mac OS, Linux)
+### Mozilla Thunderbird _(atviro kodo, Windows, Mac OS, Linux)_
 Nuo 2003 m. plėtojamos Mozilla Thunderbird el. pašto programos privalumai:
 * profilį su visais laiškais galima persikelti į bet kurios platformą - Windows > Mac OS ar Windows > Linux;
 * nenaudojami tarpiniai serveriai kaip [New Outlook atveju](https://www.heise.de/news/Microsoft-lays-hands-on-login-data-Beware-of-the-new-Outlook-9358925.html).  
@@ -13,7 +13,8 @@ Nuo 2003 m. plėtojamos Mozilla Thunderbird el. pašto programos privalumai:
 
 ## Grafinės programos
 
-### Inkscape (atviro kodo, Windows, Mac OS, Linux)
+### Inkscape
+_(atviro kodo, Windows, Mac OS, Linux)_
 Inkscape yra vektorinės (keičiant dydį kokybė nekinta) grafikos redagavimo programa, kuri gali būti naudojama kaip alternatyva Corel Draw, Adobe Illustrator programoms.
 Inkscape išsiskiria plačiu formatų palaikymu: PDF, SVG, EPS, EMF, WMF, CDR ir kt. Reikia paminėti, kad šiuolaikinės naršyklės palaiko SVG rodymą svetainėse, tad nebereikia generuoti skirtingo dydžio paveikslėlių, kad jie atrodytų gerai.
 
