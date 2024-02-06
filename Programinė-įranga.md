@@ -79,7 +79,19 @@ Programa turi interaktyvią ir intuityvią grafinę sąsają.
 
 [Parsisiųsti PDF Arranger](https://github.com/pdfarranger/pdfarranger/releases) (Windows sistemai reikia parsisiųsti ir įdiegti naujausią **MSI** failą) _(atviro kodo, Windows, Linux)_
 
-### Preview (integruota Apple Mac OS)
+### SoftMaker FreePDF
+SoftMaker FreePDF yra nemokama programa, kuri atlieka beveik visas operacijas su PDF dokumentais:
+* sujungti;
+* padalinti;
+* pasukti;
+* pertvarkyti;
+* suglaudinti failus (compress);
+* ištrinti, pasukti ar perkelti paveikslėlius/tekstą iš dokumento;
+* pridėti tekstą, paveikslėlius.
+
+[SoftMaker FreePDF](https://getfreepdf.com/en/) _(nemokama, Windows, reikia registracijos)_
+
+### Apple Preview
 Preview yra Apple standartinė **PDF** peržiūros programa, bet dažnas nežino, kad ja galima redaguoti PDF failus:
 * sujungti;
 * padalinti;
