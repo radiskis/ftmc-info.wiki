@@ -7,7 +7,11 @@ FTMC paprastą įrankį duomenų dubliavimui: [FTMC Cloud](https://cloud.ftmc.lt
 ### Mozilla Thunderbird
 Nuo 2003 m. plėtojamos Mozilla Thunderbird el. pašto programos privalumai:
 * profilį su visais laiškais galima persikelti į bet kurios platformą - Windows > Mac OS ar Windows > Linux;
-* nenaudojami tarpiniai serveriai kaip [New Outlook atveju](https://www.heise.de/news/Microsoft-lays-hands-on-login-data-Beware-of-the-new-Outlook-9358925.html).  
+* nenaudojami tarpiniai serveriai kaip [New Outlook atveju](https://www.heise.de/news/Microsoft-lays-hands-on-login-data-Beware-of-the-new-Outlook-9358925.html).
+
+Naudingi priedai:
+* [TbSync](https://addons.thunderbird.net/en-US/thunderbird/addon/tbsync) - Microsoft Exchange ActiveSync palaikymas
+* [*cloud](https://addons.thunderbird.net/en-US/thunderbird/addon/filelink-nextcloud-owncloud) - įkelkite didelius priedus į cloud.ftmc.lt talpyklą ir išsiųskite nuorodą el. paštu
 
 [Atsisiųskite Mozilla Thunderbird](https://www.thunderbird.net/) _(atviro kodo, Windows, Mac OS, Linux)_
 
