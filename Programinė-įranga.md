@@ -83,6 +83,17 @@ Programa turi interaktyvią ir intuityvią grafinę sąsają.
 
 [Parsisiųsti PDF Arranger](https://github.com/pdfarranger/pdfarranger/releases) (Windows sistemai reikia parsisiųsti ir įdiegti naujausią **MSI** failą) _(atviro kodo, Windows, Linux)_
 
+### PDFgear PDF Editor
+PDFgear PDF Editor yra nemokama programa, kuri atlieka iš esmės visas operacijas su PDF dokumentais:
+* sujungti;
+* padalinti;
+* pasukti;
+* pertvarkyti;
+* suglaudinti failus (compress);
+* ištrinti, pakeisti, pridėti tekstą, paveikslėlius.
+
+[PDFgear PDF Editor](https://www.pdfgear.com/pdf-editor-reader/) _(nemokama, Windows)_
+
 ### SoftMaker FreePDF
 SoftMaker FreePDF yra nemokama programa, kuri atlieka beveik visas operacijas su PDF dokumentais:
 * sujungti;
