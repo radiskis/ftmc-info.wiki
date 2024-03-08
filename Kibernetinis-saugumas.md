@@ -18,7 +18,11 @@ Sakysite, kad tokias svetaines greitai užblokuoja naršyklių kūrėjai ar inte
 
 ### Kaip saugotis kibernetiniame pasaulyje
 
-Šimtaprocentinio saugumo prijungtuose prie interneto įrenginiuose nereikėtų tikėtis. Bet yra būtina maksimaliai sumažinti saugumo problemų skaičių.
+Šimtaprocentinio saugumo prijungtuose prie interneto įrenginiuose nereikėtų tikėtis, bet yra **būtina maksimaliai sumažinti saugumo problemų skaičių**.
+
+Rekomendacijos saugiam kibernetiniam gyvenimui:
+1. naudotis tik gamintojų palaikoma programine įranga (jei norima naudoti nepalaikoma programine įranga, būtina tą įrenginį atjungti nuo interneto);
+1. naudotis tik patikimų kūrėjų programine įranga;
 
 
 
