@@ -34,5 +34,5 @@ Plačiau:
 1. [NKSC: kibernetinio saugumo vadovas verslui](https://www.nksc.lt/doc/Kibernetinio_saugumo_vadovas_verslui_2020.pdf)
 1. [NKSC: dar kartą apie slaptažodžius ir kitas kibernetinio saugumo priemones](https://www.nksc.lt/doc/biuleteniai/2023-03-29%20Apie%20slaptazodzius.pdf)
 1. [NKSC: tapatybės vagystės](https://www.nksc.lt/doc/biuleteniai/2020_07_31_NKSC_Tapatybes_vagystes.pdf)
-1. [RRT: būk saugus elektroninėje erdvėje]https://www.esaugumas.lt/
+1. [RRT: būk saugus elektroninėje erdvėje](https://www.esaugumas.lt/)
 
