@@ -56,7 +56,7 @@ WinMerge leidžia palyginti tekstinių failų ar aplankų skirtumus.
 Didžioji dalis kompiuterių FTMC įsigyjami su MS Office licencijomis.
 
 ### LibreOffice 
-LibreOffice biuro programų paketas, leidžia redaguoti DOCX, XLSX, PPTX failus.
+LibreOffice (ankstesnis pavadinimas: OpenOffice) biuro programų paketas, leidžia redaguoti DOCX, XLSX, PPTX failus.
 Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 * CSV failų atidarymas su neįprastu formatu nekeičiant pačio failo;
 * PDF eksportavimas labai lanksčiai nustatant paveikslėlių raiškos, suglaudinimo parametrus (MS Office daugeliu atveju pagadina;
@@ -140,3 +140,14 @@ Briss yra maža programa vienam darbui:
 * automatiškai apkirpti PDF failo puslapius, kad neliktų bereikalingų paraščių, **tinka ruošti straipsnius disertacijoms straipsnių rinkinio pagrindu**.
 ![Briss ekrano nuotrauka](https://github.com/mbaeuerle/Briss-2.0/raw/master/img/croppingView.png)
 [Parsisiųsti Foxit PDF Reader](https://github.com/mbaeuerle/Briss-2.0), JAR failo paleidimui reikalinga Java JRE sistema, kurią galima gauti iš [SapMachine](https://sap.github.io/SapMachine/), diegiant nurodyti, kad JAR failus atidarytų su diegiama programa. _(atviro kodo, Windows, Mac OS, Linux)_
+
+## Kitos programos
+### 7-zip
+7-Zip yra failų archyvų tvarkymo programa, palaikanti šiuos formatus: 7z, XZ, BZIP2, GZIP, TAR, ZIP and WIM, APFS, AR, ARJ, CAB, CHM, CPIO, CramFS, DMG, EXT, FAT, GPT, HFS, IHEX, ISO, LZH, LZMA, MBR, MSI, NSIS, NTFS, QCOW2, RAR, RPM, SquashFS, UDF, UEFI, VDI, VHD, VHDX, VMDK, XAR, Z.
+
+[Atsisiųskite 7-Zip](https://www.7-zip.org/) _(atviro kodo, Windows)_, atmaina, geriau veikianti Windows 11: [NanaZip](https://www.microsoft.com/store/apps/9N8G7TSCL18R)
+
+### Veracrypt
+Failų šifravimo programa (ankstesnis pavadinimas: TrueCrypt), ypač patogi apsaugoti nešiojamas duomenų laikmenas.
+
+[Atsisiųskite Veracrypt](https://www.veracrypt.fr/en/Home.html) _(atviro kodo, Windows, Mac OS, Linux)_
