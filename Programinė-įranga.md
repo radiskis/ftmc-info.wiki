@@ -139,7 +139,7 @@ Foxit PDF Reader yra **PDF** peržiūros programa, ja galima redaguoti PDF failu
 Briss yra maža programa vienam darbui:
 * automatiškai apkirpti PDF failo puslapius, kad neliktų bereikalingų paraščių, **tinka ruošti straipsnius disertacijoms straipsnių rinkinio pagrindu**.
 ![Briss ekrano nuotrauka](https://github.com/mbaeuerle/Briss-2.0/raw/master/img/croppingView.png)
-[Parsisiųsti Foxit PDF Reader](https://github.com/mbaeuerle/Briss-2.0), JAR failo paleidimui reikalinga Java JRE sistema, kurią galima gauti iš [SapMachine](https://sap.github.io/SapMachine/), diegiant nurodyti, kad JAR failus atidarytų su diegiama programa. _(atviro kodo, Windows, Mac OS, Linux)_
+[Parsisiųsti Briss](https://github.com/mbaeuerle/Briss-2.0/releases), JAR failo paleidimui reikalinga Java JRE sistema, kurią galima gauti iš [SapMachine](https://sap.github.io/SapMachine/), diegiant nurodyti, kad JAR failus atidarytų su diegiama programa. _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## Kitos programos
 ### 7-zip
