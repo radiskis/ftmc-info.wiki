@@ -21,14 +21,14 @@ Sakysite, kad tokias svetaines greitai užblokuoja naršyklių kūrėjai ar inte
 Šimtaprocentinio saugumo prijungtuose prie interneto įrenginiuose nereikėtų tikėtis, bet yra **būtina maksimaliai sumažinti saugumo problemų skaičių**.
 
 Rekomendacijos saugiam kibernetiniam gyvenimui:
-1. visada turėkite atsarginę svarbių duomenų kopiją;
+1. visada turėkite nepriklausomą atsarginę svarbių duomenų kopiją;
 1. naudotis tik gamintojų palaikoma programine įranga (**jei norima naudoti nepalaikoma programine įranga, būtina tą įrenginį atjungti nuo interneto**);
 1. naudotis tik patikimų kūrėjų programine įranga iš patikimų šaltinių (Windows Store, Apple App Store, Android Play Store, Ubuntu Software Centre ir pan.);
 1. laikytis programinės įrangos gamintojų rekomendacijų (neišjungti ugniasienės, antivirusinės apsaugos ir pan.);
 1. naudoti skirtingus slaptažodžius skirtingiems produktams, įjungti [dviejų faktorių autentifikaciją](https://www.esaugumas.lt/news/kas-yra-dvieju-faktoriu-autentifikacija);
 1. daug slaptažodžių atsiminti yra labai sudėtinga, tam gali pasitarnauti slaptažodžių tvarkytuvės (KeepassXC, Google Password Manager, iCloud Keychain ir pan.)
 
-Plačiau:
+Plačiau lietuvių kalba:
 1. [NKSC: mobiliųjų įrenginių apsauga](https://www.nksc.lt/mobiliuju-irenginiu-apsauga.html)
 1. [NKSC: duomenis šifruojantys virusai](https://www.nksc.lt/rekomendacijos/ransomware.html)
 1. [NKSC: kibernetinio saugumo vadovas verslui](https://www.nksc.lt/doc/Kibernetinio_saugumo_vadovas_verslui_2020.pdf)
@@ -36,3 +36,6 @@ Plačiau:
 1. [NKSC: tapatybės vagystės](https://www.nksc.lt/doc/biuleteniai/2020_07_31_NKSC_Tapatybes_vagystes.pdf)
 1. [RRT: būk saugus elektroninėje erdvėje](https://www.esaugumas.lt/)
 
+Plačiau anglų kalba:
+1. [Safeonweb.be - Belgijos kibernetinio saugumo centro patarimai](https://safeonweb.be/en/safe-internet)
+1. [JAV Kibernetinio saugumo ir infrastruktūros saugumo agentūros (CISA) patarimai](https://www.cisa.gov/topics/cybersecurity-best-practices)
