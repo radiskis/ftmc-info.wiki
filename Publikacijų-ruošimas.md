@@ -28,6 +28,14 @@ Naudojant LibreOffice paketą galima paprastai ir greitai paruošti paveikslėli
 
 **PDF failų LibreOffice produktuose galima tik paveikslėlių perkėlimui į kitas programas**, nes įkėlimas PDF paveikslėlių į Microsoft programas ribotas.
 
+### Latex, Overleaf
+**Latex paprasčiausia ir geriausia yra naudoti paveikslėlius PDF formatu**, nors sistema palaiko daug paveikslėlių formatų. 
+
+<a href="https://gitlab.sdu.dk/eld/live-pdf_tex-viewer"><img align="right" width=60% height=60% src="https://gitlab.sdu.dk/eld/live-pdf_tex-viewer/-/raw/master/doc/illustration.png"></a>
+[Inkscape](../Programinė-įranga#inkscape) yra puiki vektorinės grafikos programa ruošti paveikslėlius, skirtus naudoti Latex dokumentuose, nes turi ne tik gerą eksportavimo į PDF funkcionalumą, bet ir papildomą galimybę eksportuoti PDF brėžinius ir atskirai formules ir tekstą, kuriuos galutiniame Latex dokumente pritaikys prie dokumento šrifto ir šrifto dydžio. Darbui su sudėtingesniais paveikslėliais gali praversti šie įskiepiai:
+* [TexText](https://textext.github.io/textext/) Inkscape įskiepis; 
+* [Inkscape PDF+LaTeX Viewer](https://gitlab.sdu.dk/eld/live-pdf_tex-viewer)
+
 ### QtiPlot, SciDaVis
 Galima eksportuoti grafikus EMF, SVG, PDF, TEX formatais. Failo formato pasirinkimas priklauso nuo to, kokia programa bus naudojama tolesniam redagavimui. Paveikslėlius ne saugant, o kopijuojant visada naudojamas tinkamas EMF formatas.
 
@@ -40,3 +48,5 @@ Be anksčiau minėtų paveikslėlių formatų niuansų disertacijos straipsnių 
 Reikės:
 * [PDF redagavimo programos](../Programinė-įranga#pdf-redagavimas) puslapių trynimui
 * [Briss](../Programinė-įranga#briss) straipsnių PDF apkirpimui
+
+Su [Briss](../Programinė-įranga#briss) reikia nukirpti straipsnių paraštes, kas nesusidėtų straipsnio ir disertacijos paraštės - bus per mažos raidės. 
