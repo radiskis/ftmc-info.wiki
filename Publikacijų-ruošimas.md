@@ -2,15 +2,41 @@
 
 <a href="https://en.wikipedia.org/wiki/Vector_graphics"><img align="right" title="Example showing comparison of vector graphics and raster graphics upon magnification, Wikipedia" src="https://github.com/radiskis/ftmc-info/assets/2863891/e91d2322-dc23-4a5d-8a78-9b22a18538fb" width=30% height=30%></a>
 
-Siekiant išsaugoti paveikslėlių kokybę publikacijose yra būtina į tai atkreipti dėmesį, kitu atveju vienu netinkamu žingsniu gali ženkliai suprastėti kokybė paveikslėlių, su kurių turiniu buvo dirbama savaites.
-Pakalbėkim, kaip išlaikyti kokybę skirtingose programose. Visada pasilikite pradinius paveikslėlių šaltinius, kad esant reikalui galėtumėte atlikti reikiamus pakeitimus.
+Siekiant išsaugoti paveikslėlių kokybę publikacijose yra būtina į tai atkreipti dėmesį, kitu atveju vienu netinkamu žingsniu galima ženkliai suprastinti kokybę paveikslėlių, su kurių turiniu buvo dirbama savaites. Be to, kokybiški paveikslėliai esant reikalui gali būti pritaikyti ir kokybiškų knygų, ataskaitų ar kitų profesionalių publikacijų leidimui.
 
+Pakalbėkim, kaip išlaikyti kokybę skirtingose programose. **Visada pasilikite pradinius paveikslėlių šaltinius, kad esant reikalui galėtumėte atlikti reikiamus pakeitimus.**
 
+**Vektorine grafika turėtų pateikiama viskas** (grafikai, lentelės, tekstas, schemos, formulės ir t.t.) išskyrus nuotraukas ir kitokius specifinius vaizdus (pvz., 3D modeliavimo programų)
 
 ### Microsoft Office (Word, PowerPoint, Excel)
+Microsoft produktai leidžia paprastai ir greitai paruošti paveikslėlius, bet naudojant Microsoft įrankius yra būtina stebėti, kaip paveikslėliai keičiami, kad būtų išvengta kokybės praradimo. Taip pat reikia žinoti, kad **Microsoft produktai ženkliai pablogina rastrinių paveikslėlių kokybę eksportuojant PDF ar spausdinant**, tad tai dar viena paskata visada naudoti vektorinius paveikslėlius.
 
+**EMF - geriausias paveikslėlių formatas Microsoft produktuose**. EMF paveikslėlius galima eksportuoti ir importuoti į Microsoft produktus neprarandant kokybės.
+> Norint panaudoti Excel grafiką jį galima nukopijuoti ir įdėti Word dokumente, bet yra būtina naudoti `Įklijuoti > Specialusis įklijavimas... > Paveikslėlis (išplėstinis metafailas)` arba anglų k. `Paste > Paste Special... > Picture (Enhanced Metafile)`.
+> **Jokiu būdu nenaudoti funkcijos "Įklijuoti kaip paveikslėlį" arba "Paste as a Picture"**, nes bus pagadinama kokybė.
 
+**SVG failus Microsoft produktuose galima tik paveikslėlių perkėlimui į kitas programas**, nes eksportuojant galutinį dokumentą PDF formatu SVG paveikslėliai pakeičiami rastriniais ir kokybė ženkliai suprastėja. SVG galima naudoti tik paveikslėlių ar grafikų eksportui iš Microsoft produktų.
+
+**PDF failų Microsoft produktuose galima tik paveikslėlių perkėlimui į kitas programas**, nes įkėlimas PDF paveikslėlių į Microsoft programas ribotas.
+
+### LibreOffice
+Naudojant LibreOffice paketą galima paprastai ir greitai paruošti paveikslėlius, bet naudojant LibreOffice įrankius yra būtina stebėti, kaip paveikslėliai keičiami, kad būtų išvengta kokybės praradimo. Verta paminėti, kad LibreOffice leidžia lanksčiai nustatyti rastrinių paveikslėlių kokybę eksportuojant PDF ar spausdinant, tad galima gauti gerus rezultatus naudojant vektorinę grafiką ir, jei reikia, rastrinę grafiką.
+
+**EMF(GDI) - geriausias paveikslėlių formatas LibreOffice produktuose**. EMF(GDI) paveikslėlius galima eksportuoti ir importuoti į LibreOffice produktus neprarandant kokybės. Naudojant EMF formato paveikslėlius DOCX/XLSX/PPTX failuose išliks geras suderinamumas su Microsoft produktais.
+
+**SVG - geras paveikslėlių formatas LibreOffice produktuose**. SVG paveikslėlius galima eksportuoti ir importuoti į LibreOffice produktus neprarandant kokybės.
+
+**PDF failų LibreOffice produktuose galima tik paveikslėlių perkėlimui į kitas programas**, nes įkėlimas PDF paveikslėlių į Microsoft programas ribotas.
+
+### QtiPlot, SciDaVis
+Galima eksportuoti grafikus EMF, SVG, PDF, TEX formatais. Failo formato pasirinkimas priklauso nuo to, kokia programa bus naudojama tolesniam redagavimui. Paveikslėlius ne saugant, o kopijuojant visada naudojamas tinkamas EMF formatas.
+
+### OriginLab Origin
+Galima eksportuoti grafikus EMF, PDF, AI formatais. Failo formato pasirinkimas priklauso nuo to, kokia programa bus naudojama tolesniam redagavimui.  Paveikslėlius ne saugant, o kopijuojant standartiškai naudojamas vidinis "Origin Graph" formatas, kuris nėra tinkamas galutiniam naudojimui. **Norint nesugadinant įdėti paveikslėlį  Word dokumente  yra būtina naudoti `Įklijuoti > Specialusis įklijavimas... > Paveikslėlis (išplėstinis metafailas)`** arba anglų k. `Paste > Paste Special... > Picture (Enhanced Metafile)`.
 
 ## Disertacijų straipsnių pagrindu ruošimas
+Be anksčiau minėtų paveikslėlių formatų niuansų disertacijos straipsnių pagrindu savo į turinį įtraukia straipsnius, kurie dažniausiai prieinami PDF formatu. Į Microsoft Word ruošiamą disertaciją nėra galimybių kokybiškai įtraukti straipsnius į disertacijos turinį. Tam yra būtina naudoti išorinius įrankius.
 
-
+Reikės:
+* [PDF redagavimo programos](../Programinė-įranga#pdf-redagavimas) puslapių trynimui
+* [Briss](../Programinė-įranga#briss) straipsnių PDF apkirpimui
