@@ -6,7 +6,7 @@ Siekiant išsaugoti paveikslėlių kokybę publikacijose yra būtina į tai atkr
 
 Pakalbėkim, kaip išlaikyti kokybę skirtingose programose. **Visada pasilikite pradinius paveikslėlių šaltinius, kad esant reikalui galėtumėte atlikti reikiamus pakeitimus.**
 
-**Vektorine grafika turėtų pateikiama viskas** (grafikai, lentelės, tekstas, schemos, formulės ir t.t.) išskyrus nuotraukas ir kitokius specifinius vaizdus (pvz., 3D modeliavimo programų)
+**Vektorine grafika (formatai: SVG, EMF, EPS, PDF ir pan.) turėtų pateikiama viskas** (grafikai, lentelės, tekstas, schemos, formulės ir t.t.) išskyrus nuotraukas ir kitokius specifinius vaizdus (pvz., 3D modeliavimo programų), kurie turėtų būti rastriniai (PNG, WEBP, JPEG ir pan.)
 
 ### Microsoft Office (Word, PowerPoint, Excel)
 Microsoft produktai leidžia paprastai ir greitai paruošti paveikslėlius, bet naudojant Microsoft įrankius yra būtina stebėti, kaip paveikslėliai keičiami, kad būtų išvengta kokybės praradimo. Taip pat reikia žinoti, kad **Microsoft produktai ženkliai pablogina rastrinių paveikslėlių kokybę eksportuojant PDF ar spausdinant**, tad tai dar viena paskata visada naudoti vektorinius paveikslėlius.
