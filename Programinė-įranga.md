@@ -56,13 +56,14 @@ WinMerge leidžia palyginti tekstinių failų ar aplankų skirtumus.
 Didžioji dalis kompiuterių FTMC įsigyjami su MS Office licencijomis.
 
 ### LibreOffice 
+<img align="right" title="LibreOffice ekrano nuotrauka" src="https://github.com/radiskis/ftmc-info/assets/2863891/9ab149f2-646d-4c0c-b7d5-ba66fa43147b" width=30% height=30%>
 LibreOffice (ankstesnis pavadinimas: OpenOffice) biuro programų paketas, leidžia redaguoti DOCX, XLSX, PPTX failus.
 Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 * CSV failų atidarymas su neįprastu formatu nekeičiant pačio failo;
 * PDF eksportavimas labai lanksčiai nustatant paveikslėlių raiškos, suglaudinimo parametrus (MS Office daugeliu atveju pagadina;
 * kartais pagadintus MS Office failus galima atverti, nes naudojamas kitoks tų failų skaitymas.
 
-![libreoffice_calc](https://github.com/radiskis/ftmc-info/assets/2863891/9ab149f2-646d-4c0c-b7d5-ba66fa43147b)
+
 [Atsisiųskite LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## PDF redagavimas
@@ -71,6 +72,7 @@ Dažnai prireikia pridėti ar išmesti puslapį iš **PDF** dokumento.
 Tam naudojama dažnai Adobe Acrobat programa yra brangi ir taip pat dažnai nėra būtina.
 
 ### PDF Arranger
+<img align="right" title="PDF Arranger ekrano nuotrauka" src="https://github.com/radiskis/ftmc-info/blob/main/img/pdf_arranger.png" width=30% height=30%>
 PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
 * sujungti;
 * padalinti;
@@ -79,7 +81,6 @@ PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
 * pertvarkyti.
 
 Programa turi interaktyvią ir intuityvią grafinę sąsają.
-[[https://github.com/radiskis/ftmc-info/blob/main/img/pdf_arranger.png|alt=PDF Arranger ekrano nuotrauka]]
 
 [Parsisiųsti PDF Arranger](https://github.com/pdfarranger/pdfarranger/releases) (Windows sistemai reikia parsisiųsti ir įdiegti naujausią **MSI** failą) _(atviro kodo, Windows, Linux)_
 
@@ -136,9 +137,11 @@ Foxit PDF Reader yra **PDF** peržiūros programa, ja galima redaguoti PDF failu
 [Parsisiųsti Foxit PDF Reader](https://www.foxit.com/pdf-reader/) (būkite atidūs, nediekite kartu siūlomų programų) _(nemokama, Windows, Mac OS, Linux)_
 
 ### Briss 
+<img align="right" title="Briss ekrano nuotrauka" src="https://github.com/mbaeuerle/Briss-2.0/raw/master/img/croppingView.png" width=30% height=30%>
+
 Briss yra maža programa vienam darbui:
 * automatiškai apkirpti PDF failo puslapius, kad neliktų bereikalingų paraščių, **tinka ruošti straipsnius disertacijoms straipsnių rinkinio pagrindu**.
-![Briss ekrano nuotrauka](https://github.com/mbaeuerle/Briss-2.0/raw/master/img/croppingView.png)
+
 [Parsisiųsti Briss](https://github.com/mbaeuerle/Briss-2.0/releases), JAR failo paleidimui reikalinga Java JRE sistema, kurią galima gauti iš [SapMachine](https://sap.github.io/SapMachine/), diegiant nurodyti, kad JAR failus atidarytų su diegiama programa. _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## Kitos programos
