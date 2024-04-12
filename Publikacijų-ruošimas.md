@@ -16,6 +16,7 @@ Rastrinės grafikos formatai skirstomi į:
 * nuostolingai suglaudintus (JPEG ir pan.) - **paveikslėlio kokybė prastėja** neatstatomai su kiekvienu atidarymo-redagavimo-saugojimo ciklu; suglaudinimo artefaktų (triukšmų) išvengimui reikia naudoti kuo geresnę glaudinimo kokybę (angl., quality);
 * be nuostolių suglaudintus (PNG, BMP, ir pan.) - **paveikslėlio kokybė nesikeičia** nepriklausomai nuo atidarymo-redagavimo-saugojimo ciklų.
 
+Kai kurie formatai (WEBP, TIFF ir pan.) gali saugoti tiek nuostolingai suglaudintus, tiek be nuostolių suglaudintus vaizdus, tad reikia būti atidiems!
 
 Pakalbėkim, kaip išlaikyti kokybę skirtingose programose. **‼️Visada pasilikite pradinius paveikslėlių šaltinius, kad esant reikalui galėtumėte atlikti reikiamus pakeitimus.**
 
