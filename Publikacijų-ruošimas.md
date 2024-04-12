@@ -4,13 +4,17 @@
 
 Siekiant išsaugoti paveikslėlių kokybę publikacijose yra būtina į tai atkreipti dėmesį, kitu atveju vienu netinkamu žingsniu galima ženkliai suprastinti kokybę paveikslėlių, su kurių turiniu buvo dirbama savaites. Be to, kokybiški paveikslėliai esant reikalui gali būti pritaikyti ir kokybiškų knygų, ataskaitų ar kitų profesionalių publikacijų leidimui.
 
-**Vektorine grafika (formatai: SVG, EMF, EPS, PDF ir pan.) turėtų pateikiama daugelis grafinės informacijos** (grafikai, lentelės, tekstas, schemos, formulės ir t.t.)
+**Vektorine grafika (formatai: SVG, EMF, EPS, PDF ir pan.) turėtų pateikiama daugelis grafinės informacijos** (grafikai, lentelės, tekstas, schemos, formulės ir t.t.), galima didinti, mažinti, redaguoti neprarandant kokybės. Vektorinių paveikslėlių raiška yra begalinė.
 
 **Rastrinė grafika (PNG, WEBP, JPEG, TIFF, BMP ir pan.) yra skirta nuotraukoms ir kitokiems specifiniams vaizdams** (pvz., 3D 
-modeliavimo programų), kurie negali būti pateikiami vektorine grafika. Rastrinės grafikos formatai skirstomi į:
+modeliavimo programų), kurie negali būti pateikiami vektorine grafika.
+
+Labai svarbus rastrinių paveikslėlių parametras yra raiška (angl., resolution), išreiškiama taškų skaičiumi, pvz., 1920x1080 px. Nuo raiškos ir galutinės medijos (ekranas, atspausdinta nuotrauka, žurnalas ir pan.) priklauso galimi didžiausi fiziniai vaizdo matmenys, kada nebus matomo kokybės praradimo. Skirtingoms medijoms susieti vaizdų raišką su fiziškai atvaizduojamais matmenimis įvedamas [DPI (angl., dots per inch)](https://en.wikipedia.org/wiki/Dots_per_inch) parametras, pvz., kokybiško ekrano DPI = 200 dots/in, spaudinių DPI bent 600 dots/in. Galime įvertinti, kad norint atspausdint kokybišką fizinio A4 dydžio rastrinį paveikslėlį yra reikalinga bent 4962 x 7020 px raiška.
+
+Rastrinės grafikos formatai skirstomi į:
 <a href="https://en.wikipedia.org/wiki/Compression_artifact"><img align="right" title="The example of compression artifacts used in the JPEG algorithm contributed by User:Jclin, Wikipedia" src="https://github.com/radiskis/ftmc-info/assets/2863891/87a0191d-f8c7-4627-ae53-a28fd933f777" width=10% height=10%></a>
-* be nuostolių suglaudintus (PNG, BMP, ir pan.) - paveikslėlio kokybė nesikeičia nepriklausomai nuo atidarymo-redagavimo-saugojimo ciklų;
-* nuostolingai suglaudintus (JPEG ir pan.) - paveikslėlio kokybė prastėja neatstatomai su kiekvienu atidarymo-redagavimo-saugojimo ciklu.
+* nuostolingai suglaudintus (JPEG ir pan.) - **paveikslėlio kokybė prastėja** neatstatomai su kiekvienu atidarymo-redagavimo-saugojimo ciklu; suglaudinimo artefaktų (triukšmų) išvengimui reikia naudoti kuo geresnę glaudinimo kokybę (angl., quality);
+* be nuostolių suglaudintus (PNG, BMP, ir pan.) - **paveikslėlio kokybė nesikeičia** nepriklausomai nuo atidarymo-redagavimo-saugojimo ciklų.
 
 
 Pakalbėkim, kaip išlaikyti kokybę skirtingose programose. **‼️Visada pasilikite pradinius paveikslėlių šaltinius, kad esant reikalui galėtumėte atlikti reikiamus pakeitimus.**
