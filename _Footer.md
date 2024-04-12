@@ -1,0 +1,1 @@
+Pastebėtas klaidas ir pasiūlymus siųskite domas.jokubauskis@ftmc.lt.
