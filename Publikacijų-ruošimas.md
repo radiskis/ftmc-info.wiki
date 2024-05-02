@@ -46,7 +46,7 @@ Naudojant LibreOffice paketą galima paprastai ir greitai paruošti paveikslėli
 ### Latex, Overleaf
 **Latex paprasčiausia ir geriausia yra naudoti paveikslėlius PDF formatu**👍, nors sistema palaiko daug paveikslėlių formatų. 
 
-<a href="https://gitlab.sdu.dk/eld/live-pdf_tex-viewer"><img align="right" width=60% height=60% src="https://gitlab.sdu.dk/eld/live-pdf_tex-viewer/-/raw/master/doc/illustration.png"></a>
+<a href="https://gitlab.sdu.dk/eld/live-pdf_tex-viewer"><img align="right" width=60% height=60% background="white" src="https://gitlab.sdu.dk/eld/live-pdf_tex-viewer/-/raw/master/doc/illustration.png"></a>
 [Inkscape](../Programinė-įranga#inkscape) yra puiki vektorinės grafikos programa ruošti paveikslėlius, skirtus naudoti Latex dokumentuose, nes turi ne tik gerą eksportavimo į PDF funkcionalumą, bet ir papildomą galimybę, vadinamą **pdf_tex**, eksportuoti PDF brėžinius ir atskirai formules ir tekstą, kuriuos galutiniame Latex dokumente pritaikys prie dokumento šrifto ir šrifto dydžio. Darbui su sudėtingesniais paveikslėliais gali praversti šie įskiepiai:
 * [TexText](https://textext.github.io/textext/) Inkscape įskiepis; 
 * [Inkscape PDF+LaTeX Viewer](https://gitlab.sdu.dk/eld/live-pdf_tex-viewer)
