@@ -74,6 +74,7 @@ Tam naudojama dažnai Adobe Acrobat programa yra brangi ir taip pat dažnai nėr
 ### PDF Arranger
 <img align="right" title="PDF Arranger ekrano nuotrauka" src="https://github.com/radiskis/ftmc-info/blob/main/img/pdf_arranger.png" width=30% height=30%>
 PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
+
 * sujungti;
 * padalinti;
 * pasukti;
