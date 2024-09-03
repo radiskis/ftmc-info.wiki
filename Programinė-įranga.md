@@ -146,6 +146,12 @@ Briss yra maža programa vienam darbui:
 [Parsisiųsti Briss](https://github.com/mbaeuerle/Briss-2.0/releases), JAR failo paleidimui reikalinga Java JRE sistema, kurią galima gauti iš [SapMachine](https://sap.github.io/SapMachine/), diegiant nurodyti, kad JAR failus atidarytų su diegiama programa. _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## Kitos programos
+### GNU Octave
+* Powerful mathematics-oriented syntax with built-in 2D/3D plotting and visualization tools
+* Free software, runs on GNU/Linux, macOS, BSD, and Microsoft Windows
+* Drop-in compatible with many Matlab scripts
+[Atsisiųskite GNU Octave](https://octave.org/)
+
 ### 7-zip
 7-Zip yra failų archyvų tvarkymo programa, palaikanti šiuos formatus: 7z, XZ, BZIP2, GZIP, TAR, ZIP and WIM, APFS, AR, ARJ, CAB, CHM, CPIO, CramFS, DMG, EXT, FAT, GPT, HFS, IHEX, ISO, LZH, LZMA, MBR, MSI, NSIS, NTFS, QCOW2, RAR, RPM, SquashFS, UDF, UEFI, VDI, VHD, VHDX, VMDK, XAR, Z.
 
