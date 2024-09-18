@@ -68,7 +68,8 @@ Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 [Atsisiųskite LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) _(atviro kodo, Windows, Mac OS, Linux)_
 
 ### LanguageTool
-LanguageTool yra atviro kodo AI pagrįstas gramatikos tikrintuvas. Įklijuokite tekstą arba pradėkite rašyti toliau, kad patikrintumėte gramatines ir rašybos klaidas skirtingomis kalbomis.
+LanguageTool yra atvirojo kodo korektūros programinė įranga anglų, ispanų, prancūzų, vokiečių, portugalų, lenkų, olandų ir daugiau nei 20 kitų kalbų (_lietuvių kalbos nėra_). Jis randa daug klaidų, kurių paprastas rašybos tikrintuvas negali aptikti.
+
 Kitaip nei Grammarly ar kiti gramatikos tikrinimo įrankiai LanguageTool gali veikti vietiniame kompiuteryje.
 
 LanguageTool gali veikti kaip:
