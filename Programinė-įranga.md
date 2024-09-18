@@ -3,6 +3,7 @@ Atsarginių kopijų darymas yra būtinas tiek organizacijoje, tiek privačiame g
 
 FTMC turi paprastą įrankį darbinių duomenų dubliavimui: [FTMC Cloud](https://cloud.ftmc.lt/). Jis leidžia ne tik turėti nuolatinį duomenų sinchronizavimą su prižiūrimu FTMC serveriu, bet ir dalintis tais duomenimis tiek su FTMC darbuotojais, tiek su kolegomis kitose organizacijose.
 
+
 ## El. pašto programos
 ### Mozilla Thunderbird
 Nuo 2003 m. plėtojamos Mozilla Thunderbird el. pašto programos privalumai:
@@ -65,6 +66,18 @@ Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 
 
 [Atsisiųskite LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) _(atviro kodo, Windows, Mac OS, Linux)_
+
+### LanguageTool
+LanguageTool yra atviro kodo AI pagrįstas gramatikos tikrintuvas. Įklijuokite tekstą arba pradėkite rašyti toliau, kad patikrintumėte gramatines ir rašybos klaidas skirtingomis kalbomis.
+Kitaip nei Grammarly ar kiti gramatikos tikrinimo įrankiai LanguageTool gali veikti vietiniame kompiuteryje.
+
+LanguageTool gali veikti kaip:
+* naršyklių priedas,
+* Thunderbird, Outlook priedas
+* LibreOffice priedas,
+* TexStudio priedas (LaTex redagavimui).
+
+[Svetainė](https://www.languagetool.org/), [kodas](https://github.com/languagetool-org/languagetool) _(atviro kodo, Windows, Mac OS, Linux)_
 
 ## PDF redagavimas
 
