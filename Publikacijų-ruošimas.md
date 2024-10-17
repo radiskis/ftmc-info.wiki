@@ -63,7 +63,7 @@ Galima eksportuoti grafikus EMF, PDF, AI formatais. Failo formato pasirinkimas p
 Be anksčiau minėtų paveikslėlių formatų niuansų disertacijos straipsnių pagrindu savo į turinį įtraukia straipsnius, kurie dažniausiai prieinami PDF formatu. Į Microsoft Word ruošiamą disertaciją nėra galimybių kokybiškai įtraukti straipsnius į disertacijos turinį. Tam yra būtina naudoti išorinius įrankius.
 
 Reikės:
-* [PDF redagavimo programos](/Programinė-įranga#pdf-redagavimas) puslapių trynimui
+* [PDF redagavimo programos](../Programinė-įranga#pdf-redagavimas) puslapių trynimui
 * [Briss](../Programinė-įranga#briss) straipsnių PDF apkirpimui
 
 Su [Briss](../Programinė-įranga#briss) reikia nukirpti straipsnių paraštes, kas nesusidėtų straipsnio ir disertacijos paraštės - bus per mažos raidės. 
