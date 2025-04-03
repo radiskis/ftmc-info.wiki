@@ -54,7 +54,7 @@ WinMerge leidžia palyginti tekstinių failų ar aplankų skirtumus.
 
 ## Biuro (Office) programos
 
-Didžioji dalis kompiuterių FTMC įsigyjami su MS Office licencijomis.
+Visi FTMC darbuotojai turi Microsoft 365 paskyras, kurios leidžia naudoti Microsoft Office programas.
 
 ### LibreOffice 
 <img align="right" title="LibreOffice ekrano nuotrauka" src="https://github.com/radiskis/ftmc-info/assets/2863891/9ab149f2-646d-4c0c-b7d5-ba66fa43147b" width=30% height=30%>
@@ -63,7 +63,6 @@ Be standartinių funkcijų LibreOffice turi kartais praverčiančių funkcijų:
 * CSV failų atidarymas su neįprastu formatu nekeičiant pačio failo;
 * PDF eksportavimas labai lanksčiai nustatant paveikslėlių raiškos, suglaudinimo parametrus (MS Office daugeliu atveju pagadina;
 * kartais pagadintus MS Office failus galima atverti, nes naudojamas kitoks tų failų skaitymas.
-
 
 [Atsisiųskite LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) _(atviro kodo, Windows, Mac OS, Linux)_
 
@@ -85,6 +84,17 @@ LanguageTool gali veikti kaip:
 Dažnai prireikia pridėti ar išmesti puslapį iš **PDF** dokumento.
 Tam naudojama dažnai Adobe Acrobat programa yra brangi ir taip pat dažnai nėra būtina.
 
+### PDFgear PDF Editor
+PDFgear PDF Editor yra nemokama programa, kuri atlieka iš esmės visas operacijas su PDF dokumentais:
+* sujungti;
+* padalinti;
+* pasukti;
+* pertvarkyti;
+* suglaudinti failus (compress);
+* ištrinti, pakeisti, pridėti tekstą, paveikslėlius.
+
+[PDFgear PDF Editor](https://www.pdfgear.com/pdf-editor-reader/) _(nemokama, Windows)_
+
 ### PDF Arranger
 <img align="right" title="PDF Arranger ekrano nuotrauka" src="https://github.com/radiskis/ftmc-info/blob/main/img/pdf_arranger.png" width=30% height=30%>
 PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
@@ -98,17 +108,6 @@ PDF Arranger yra maža programa, kuri moka tokias operacijas su PDF dokumentais:
 Programa turi interaktyvią ir intuityvią grafinę sąsają.
 
 [Parsisiųsti PDF Arranger](https://github.com/pdfarranger/pdfarranger/releases) (Windows sistemai reikia parsisiųsti ir įdiegti naujausią **MSI** failą) _(atviro kodo, Windows, Linux)_
-
-### PDFgear PDF Editor
-PDFgear PDF Editor yra nemokama programa, kuri atlieka iš esmės visas operacijas su PDF dokumentais:
-* sujungti;
-* padalinti;
-* pasukti;
-* pertvarkyti;
-* suglaudinti failus (compress);
-* ištrinti, pakeisti, pridėti tekstą, paveikslėlius.
-
-[PDFgear PDF Editor](https://www.pdfgear.com/pdf-editor-reader/) _(nemokama, Windows)_
 
 ### SoftMaker FreePDF
 SoftMaker FreePDF yra nemokama programa, kuri atlieka beveik visas operacijas su PDF dokumentais:
@@ -164,12 +163,15 @@ Briss yra maža programa vienam darbui:
 * Powerful mathematics-oriented syntax with built-in 2D/3D plotting and visualization tools
 * Free software, runs on GNU/Linux, macOS, BSD, and Microsoft Windows
 * Drop-in compatible with many Matlab scripts
-[Atsisiųskite GNU Octave](https://octave.org/)
+
+[Atsisiųskite GNU Octave](https://octave.org/) _(atviro kodo, Windows, Linux, Mac OS)_
 
 ### 7-zip
 7-Zip yra failų archyvų tvarkymo programa, palaikanti šiuos formatus: 7z, XZ, BZIP2, GZIP, TAR, ZIP and WIM, APFS, AR, ARJ, CAB, CHM, CPIO, CramFS, DMG, EXT, FAT, GPT, HFS, IHEX, ISO, LZH, LZMA, MBR, MSI, NSIS, NTFS, QCOW2, RAR, RPM, SquashFS, UDF, UEFI, VDI, VHD, VHDX, VMDK, XAR, Z.
 
-[Atsisiųskite 7-Zip](https://www.7-zip.org/) _(atviro kodo, Windows)_, atmaina, geriau veikianti Windows 11: [NanaZip](https://www.microsoft.com/store/apps/9N8G7TSCL18R)
+[Atsisiųskite 7-Zip](https://www.7-zip.org/) _(atviro kodo, Windows)_, modernesnė atmaina: [NanaZip](https://www.microsoft.com/store/apps/9N8G7TSCL18R)
+
+**Dėmesio**, nuo Windows 11 24H2 palaiko Zip, RAR, 7z ir pan. archyvus be papildomų programų.
 
 ### Veracrypt
 Failų šifravimo programa (ankstesnis pavadinimas: TrueCrypt), ypač patogi apsaugoti nešiojamas duomenų laikmenas.
