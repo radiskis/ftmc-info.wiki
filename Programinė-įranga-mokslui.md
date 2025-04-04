@@ -13,7 +13,6 @@ FreeCAD allows you to import and export models and many other kinds of data from
 [Atsisiųskite FreeCAD](https://www.freecad.org/) _(atviro kodo, Windows, Linux, Mac OS)_
 
 ## nanoCAD v.5 free
-free CAD software
 
 nanoCAD Free offers a familiar interface with native DWG support. This easy-to-use free CAD software, being a legacy version 5 of the platform, is suitable for both individual and business use on non-profit projects. Registration and yearly license renewal are entirely free.
 
