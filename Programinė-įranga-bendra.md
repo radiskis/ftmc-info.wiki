@@ -79,7 +79,7 @@ LanguageTool gali veikti kaip:
 
 [Svetainė](https://www.languagetool.org/), [kodas](https://github.com/languagetool-org/languagetool) _(atviro kodo, Windows, Mac OS, Linux)_
 
-## NAPS2 Scan documents to PDF
+### NAPS2 Scan documents to PDF
 
 NAPS2 is a document scanning application with a focus on simplicity and ease of use. Scan your documents from WIA, TWAIN, SANE, and ESCL scanners, organize the pages as you like, and save them as PDF, TIFF, JPEG, or PNG. Optical character recognition (OCR) is available using [Tesseract](https://github.com/tesseract-ocr/tesseract).
 
